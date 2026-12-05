@@ -1,0 +1,12 @@
+# Gems conf files
+Gens.cfg
+language.dat
+
+# Sega ROMS
+*.gen
+*.smd
+
+# Paths
+/ZPath/AsmPath.txt
+/ZPath/FixHeaderPath.txt
+/pathToOrigRom.asm
